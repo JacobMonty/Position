@@ -1,0 +1,179 @@
+
+
+
+:root {
+
+
+    /*font sizes*/
+    --font-size-s: 0.9rem;
+    --font-size-n: 1rem;
+    --font-size-m: 1.12rem;
+    --font-size-l: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 2.3rem;
+    --font-size-xxxl: 3rem;
+    
+
+    /*Font weight*/
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+}
+
+
+#jumpMenu {
+
+  height: 100%;
+  width: 150px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #fbff00;
+  overflow-x: hidden;
+  padding-top: 20px;
+  text-align: center;
+  color:black;
+  font-size: var(--font-size-l);
+  line-height: 200%;
+
+
+  
+
+}
+
+
+
+
+
+main {
+
+    margin-left: 150px;
+
+}
+
+
+
+header {
+
+    position: sticky;
+    top: 0;
+    
+    padding: 10px 10px;
+    background: #ff0000;
+    text-align: center; 
+    font-size: var(--font-size-xl);
+
+    align-self: flex-start;
+    align-items: start;
+
+
+
+
+
+    
+
+}
+
+h1 {
+    text-align: center;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    padding: 10px 10px;
+    background: #212121;
+
+    align-self: flex-start;
+    align-items: start;
+    white-space-collapse: collapse;
+    
+    
+}
+
+main header nav button {
+
+    border: none;
+    color: rgb(255, 255, 255);
+    background: blue;
+    padding: 10px 64px;
+    display: flex;
+    gap: 25px;
+    width: 20%;
+    margin-right: auto;
+    text-align: center; 
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+#container {
+
+    display: flex; 
+    justify-content: space-around; 
+    padding: 1%;
+    gap: 1rem;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-all;
+
+}
+
+div article {
+
+    width: 240px;
+    padding: 20px;
+    margin: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-all;
+
+}
+
+#thanks {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 20%;
+    height: 5%;
+    padding: 20px;
+    border-style: solid;
+    border-width: 10px;
+    border: 10px;
+    border-color: black;
+    background-color: rgb(117, 226, 246);
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: var(--font-size-l);
+    align-self: flex-start;
+    align-items: start;
+    overflow: visible;
+
+    
+}
+
+
+footer p {
+    text-align: center;
+}
+
+address {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 20px;
+    margin: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-all;
+}
+
+
